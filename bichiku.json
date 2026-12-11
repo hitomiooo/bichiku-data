@@ -1,413 +1,190 @@
 {
- "report": {
-  "factors": [
-   {
-    "cat": "世界｜中東・エネルギー",
-    "facts": [
-     "12月10日（木）のBloomberg（gCaptain掲載）：フジャイラ・ソハール向けの少なくとも6隻がオマーン湾・アラビア海で待機。フジャイラ沖の停泊船は12月3〜6日に40隻超減ったが、なお約120隻（JMIC）。この1週間でフジャイラ周辺の複数の船が攻撃され、日本の大型タンカー2隻が引き返したと報道（gCaptain／Bloomberg 12月10日）",
-     "12月9日（水）、米中央軍（CENTCOM）はロンドンの会合で、夏以降約4,500隻の商船が米軍の「保護」の下で海峡を通過したと説明（保護の中身は定義されていない）。12月4〜9日にイランの機雷敷設用ドローン2機を破壊したとしている（House of Saud 12月10日）",
-     "JMICは12月6日、オマーン湾の脅威レベルを「SUBSTANTIAL」に引き上げ、ホルムズ海峡は「SEVERE」のまま。マースクはフジャイラは「もはや確実に安全とはいえない」と警告（House of Saud 12月10日）",
-     "straits.live（12月10日0時UTC確認）：海峡は「閉鎖」284日目（2月28日から）。IMF PortWatchの直近値（12月6日）で通航2隻（通常は1日約85隻、AIS発信船のみ）。ブレントは90.11ドル（24時間で-0.62%）。12月9日、米国はイランの石油取引を助けた海運ネットワークに制裁を科したと掲載",
-     "12月9日（水）、イラン海軍は、警告を無視し位置発信装置を切って立入禁止区域に入った石油タンカー1隻が、海峡東部で機雷に触れて火災を起こし停止したと発表。船名・乗員・積み荷・死傷者の情報はない（Anadolu／anews 12月9日）",
-     "12月9日（水）、革命防衛隊海軍は、発信装置を切って瀬取り（船から船への原油移送）をしていた石油タンカー2隻が海峡東部で機雷に触れて炎上したと主張（Press TV 12月9日）。straits.liveは海事当局による確認はないとしている",
-     "straits.live（12月9日21時UTC更新）：海峡の状態は「閉鎖」で284日目。IMF PortWatchの暫定値では12月6日の商業通航は2隻（通常は1日約85隻、AIS発信船のみ）。ブレント先物は89.83ドル（24時間で-0.95%、約15分遅れの値）",
-     "新華社の12月9日の解説：CBSがKplerを引用して11月1〜27日に少なくとも19隻が攻撃されたと報道。米中央軍は12月4日、ここ数か月で4,000隻超の商船が米軍の保護下で通過したと発表。2025年は1日約2,000万バレルの原油・石油製品が海峡を通過（IEA）（新華社 12月9日）",
-     "12月7日（月）深夜、カタールのNakilat社が保有するLNG船「Umm Slal」（26.6万㎥のQ-Max）が、オマーン・ハサブの北東約9海里を出航中に正体不明の飛来物で被弾し火災。Nakilatは負傷者なし・船体損傷ありで調査中と発表（HNGN 12月8日）",
-     "12月7日（月）、UKMTOは海峡でタンカーが正体不明の飛来物に被弾したとの報告を受けたと発表。船会社の保安担当者によると損傷・環境影響なし、乗員は無事。船名・船籍は示されていない（Gulf News 12月8日のライブ記事、7日20時19分の項）",
-     "12月8日（火）、カタール外務省は今回の攻撃を「国際法と国連憲章への明白な違反」「深刻なエスカレーション」と非難し、必要なあらゆる措置をとる権利を留保するとした。イランは発射を認めていない（HNGN 12月8日）",
-     "12月7〜8日、イラン革命防衛隊は海峡で石油タンカー3隻が機雷に触れて爆発・火災を起こしたと主張し、8日早朝にもハサブ港の北でタンカーが機雷に触れて爆発・炎上したと発表。いずれも船名はなく独立した確認はない（Gulf News 12月8日、Trend 12月8日）",
-     "ブレント原油は12月7日（月）に一時1.10ドル高の93.73ドル（Gulf News）。12月8日（火）は89.59ドル前後で4営業日続落・約2週間ぶりの安値圏と報じられた（HNGN 12月8日）。いずれも取引時間中の値で、公式の終値は確認できていない",
-     "HNGNは、海峡の通航は戦前の1日約130隻から、日によっては10隻程度まで減っていると伝えた（日付の明示なし）。12月8日のstraits.live（ホルムズ通航状況）は今回開けなかった"
-    ],
-    "guess": [
-     "推測：イラン側の攻撃・機雷被害の主張が連日続き、フジャイラ周辺も危険視されているため、通航がほぼ止まった状態は当面続く可能性が高いと考えられます",
-     "推測：原油価格は90ドル前後で推移しており、攻撃の続報で上下に振れやすいと考えられます",
-     "点数95はこのアプリの判断（据え置き）"
-    ],
-    "id": "hormuz",
-    "score": 95,
-    "sources": [
-     {
-      "t": "Strait of Hormuz 通航状況（straits.live 12月10日0時UTC確認）",
-      "u": "https://straits.live/"
-     },
-     {
-      "t": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz（House of Saud 12月10日）",
-      "u": "https://houseofsaud.com/iran-hormuz-tanker-escorts-dec9/"
-     },
-     {
-      "t": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz（gCaptain／Bloomberg 12月10日）",
-      "u": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
-     },
-     {
-      "t": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz（anews／Anadolu 12月9日）",
-      "u": "https://www.anews.com.tr/middle-east/2026/12/09/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz"
-     },
-     {
-      "t": "Non-compliant oil tanker catches fire after striking naval mine（Press TV 12月9日・イラン国営系）",
-      "u": "https://www.presstv.co.uk/Detail/2026/12/09/782740/non-compliant-oil-tanker-catches-fire-after-striking-naval-mine-in-strait-of-hormuz-navy"
-     },
-     {
-      "t": "Explainer: What's behind frequent tanker attacks in Strait of Hormuz（新華社 12月9日）",
-      "u": "https://english.news.cn/20261209/ffda7e9a027e4e4fbbaa493b23f0a4e1/c.html"
-     },
-     {
-      "t": "Qatar Accuses Iran After LNG Carrier Struck in Hormuz（HNGN 12月8日）",
-      "u": "https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm"
-     },
-     {
-      "t": "Middle East conflict: Iran supreme leader yet to approve nuclear talks as two tankers report incidents in Strait of Hormuz（Gulf News 12月8日）",
-      "u": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
-     },
-     {
-      "t": "IRGC says tanker hits sea mine north of Oman's Khasab port in Hormuz（Trend 12月8日）",
-      "u": "https://www.trend.az/iran/4255195.html"
-     },
-     {
-      "t": "Middle East Eye（12月7日）UKMTO tanker hit",
-      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-hormuz"
-     },
-     {
-      "t": "ABC News Iran live updates（12月6〜7日）",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-     },
-     {
-      "t": "Wisevoter（12月7日）Brent Crude Rises Above $92",
-      "u": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
-     }
-    ],
-    "title": "12月9日、CENTCOMは夏以降約4,500隻が米軍の保護下で通過と説明。イラン側は同日もタンカーの爆発・機雷被害を主張（独立確認なし）。海峡は「閉鎖」284日目",
-    "weight": 25
-   },
-   {
-    "cat": "世界｜各国政府の交渉",
-    "facts": [
-     "IranWire（12月8日）によると、アラグチ外相は7日公開のインタビューで「イスラマバードでの合意（覚書）はもはや議題にない」とし、米中間選挙前に仲介者を通じて新提案を出したと説明。条件は「戦争が再発しないという信頼できる保証」で、米国が要求を受け入れれば海峡は「直ちに再開」すると述べた（IranWire 12月8日）",
-     "同インタビューでアラグチ外相は、現状を「戦争でも平和でもない」と表現し、海峡での偶発的な軍事衝突が戦争再開につながりうると警告（IranWire 12月8日）",
-     "12月9日（水）、米国はイランの石油取引を助けた海運関係者のネットワークに制裁。米国は制裁と海上封鎖でイランの石油輸出は止まったとしている（straits.live 12月9日22時の項）",
-     "12月9日、国連で80か国がホルムズ海峡の再開を求めたと straits.live が掲載（見出しのみ確認、詳細は未確認）",
-     "12月7日（月）公開の米番組（タッカー・カールソン・ショー）で、イランのアラグチ外相は米国との直接の連絡をやめ「すべて仲介者を通す」と発言。一方でバンス副大統領のチームとは外交を続ける可能性があるとした（NewsCubby 12月8日）",
-     "カタール首相顧問のアンサリ氏はAPに対し、6月の覚書は崩れ、仲介国は別の提案を準備中で数週間以内に示せる可能性があると述べた。12月8日夜（米東部時間）時点で交渉の日程は決まっていない（NewsCubby 12月8日）",
-     "米当局者はAxios（12月4日）に「米国とイランは現在、交渉も協議もしていない」と述べた（NewsCubby 12月8日による引用）",
-     "12月7日（月）、イラン原子力庁のエスラミ長官は国営テレビで、最高指導者モジタバ・ハメネイ師は核交渉を許可していないと述べた。IAEAはイラン国内で査察を行っていないと報じられた（Gulf News 12月8日、HNGN 12月8日）",
-     "12月7日、イラン外務省のバガイ報道官は米国の新たな制裁は「交渉でも外交でもない」とし、米国が要求に応じればホルムズ海峡再開の提案は有効だと述べた（Gulf News 12月8日）",
-     "12月7日夜、トランプ大統領はイランは「行き詰まり」にあり「もうイランと取引する必要はない。彼らには石油がない」と発言。ベッセント財務長官はイランは月末までに石油収入を「すべて」失うと書いた（いずれも本人の主張、HNGN 12月8日）",
-     "HNGNによると、バンス副大統領は米国は「大規模な戦闘作戦の段階にはない」と述べた（HNGN 12月8日、一次発言は未確認）",
-     "12月8日（火）、カタール外務省はLNG船被弾を「敵対行為」「深刻なエスカレーション」と非難。GCC事務総長も非難した（HNGN 12月8日）",
-     "12月7日、ロシアのラブロフ外相とイランのアラグチ外相が電話会談し、ロシアは外交解決への支持を改めて表明（Gulf News 12月8日）",
-     "12月7日（月）、米中央軍はオマーン湾でアンゴラ船籍のLPG船「Fogas」を航行不能にしたとHNGNは伝えた（HNGNは日曜と記載）。7月以降166隻を回航させ、7隻を航行不能または撃沈したとしている（HNGN 12月8日）"
-    ],
-    "guess": [
-     "推測：直接の連絡が途絶え追加制裁も続くため、近いうちに海峡が再開される見通しは立ちにくいと考えられます",
-     "点数88はこのアプリの判断（据え置き）"
-    ],
-    "id": "diplomacy",
-    "score": 88,
-    "sources": [
-     {
-      "t": "Strait of Hormuz 通航状況（straits.live 12月10日0時UTC確認）",
-      "u": "https://straits.live/"
-     },
-     {
-      "t": "Araghchi Says Iran Is Open to Continuing Talks With JD Vance's Team（IranWire 12月8日）",
-      "u": "https://iranwire.com/en/news/161309-araghchi-says-iran-is-open-to-continuing-talks-with-jd-vances-team/"
-     },
-     {
-      "t": "Iran says it cut direct U.S. contact but is open to Vance talks（NewsCubby 12月8日）",
-      "u": "https://www.newscubby.com/briefings/iran-direct-us-contact-vance-talks-december-2026"
-     },
-     {
-      "t": "Qatar Accuses Iran After LNG Carrier Struck in Hormuz（HNGN 12月8日）",
-      "u": "https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm"
-     },
-     {
-      "t": "Middle East conflict: Iran supreme leader yet to approve nuclear talks as two tankers report incidents in Strait of Hormuz（Gulf News 12月8日）",
-      "u": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
-     },
-     {
-      "t": "ABC News Iran live updates（12月6〜7日）",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-     },
-     {
-      "t": "Al Jazeera Iran war live（12月7日）",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
-     },
-     {
-      "t": "The National（12月7日）Iran workers face inflation tsunami",
-      "u": "https://www.thenationalnews.com/news/gulf/2026/12/07/iran-workers-face-inflation-tsunami-as-us-blockade-bites/"
-     },
-     {
-      "t": "Middle East conflict: smoke rises from Riyadh tower as tanker hit by unknown projectile near Strait of Hormuz（Gulf News 12月6日）",
-      "u": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
-     },
-     {
-      "t": "Tanker struck by unknown projectile while at anchor off UAE coast, UKMTO says（Iran International 12月6日）",
-      "u": "https://www.iranintl.com/en/202612064732"
-     },
-     {
-      "t": "Qatar touts efforts to revive US-Iran talks despite months-long deadlock（Times of Israel 12月1日〜）",
-      "u": "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/"
-     },
-     {
-      "t": "Middle East War: US fighter jet crashes near Iran, Riyadh targeted for third straight night（Gulf News 12月5日）",
-      "u": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926"
-     }
-    ],
-    "title": "アラグチ外相「イスラマバード合意はもはや議題にない」。米国は12月9日に追加制裁。交渉日程は決まっていない",
-    "weight": 10
-   },
-   {
-    "cat": "日本政府｜燃料",
-    "facts": [
-     "12月10日（木）〜16日（水）の補助はガソリン・軽油・灯油とも1L当たり23.2円（前週24.2円）、基準価格は174.0円（前週172.0円）。12月7日調査のレギュラー全国平均は171.8円/L、補助がない場合は196.0円（いずれも資源エネルギー庁資料をもとにした非公式サイト「日本の石油備蓄」の掲載、12月9日時点）",
-     "同サイトでは、1月以降の基準価格と補助の終了時期はまだ公表されていない（12月7日時点）。12月11日朝の更新でも資源エネルギー庁の特設サイトは開けず、公式資料で直接確認はできていない",
-     "12月3日（木）、政府はガソリン補助の段階的な縮小を開始。基準価格を3日172円、10日174円、17日175円へ引き上げ、月内に計5円縮小。春に向けて毎月5円ずつ引き上げる方針。補助の基金残高は10月末で約2,700億円（共同通信／熊本日日新聞 12月3日）",
-     "補助金情報サイトによると、1月以降の基準価格と補助の終了時期は未発表。補助額は毎週水曜ごろ資源エネルギー庁の特設サイトで公表される（補助金レーダー 12月7日更新）",
-     "11月30日（月）時点の全国平均：レギュラーガソリン170.0円/L（前週比+0.1円）、軽油159.5円/L、灯油144.3円/L（資源エネルギー庁 PDF）。18L換算は約2,597円（1L価格×18で計算、公式の18L値は今回開けたページでは確認できていない）",
-     "12月3日（木）〜9日（水）の補助はガソリン・軽油・灯油とも1L当たり24.2円（前週27.3円）。算定の基準価格は172.0円（資源エネルギー庁 PDF）",
-     "資源エネルギー庁のPDFでは、ガソリンの暫定税率廃止は12月31日、軽油は4月1日と表示されている（資源エネルギー庁 PDF）",
-     "同サイトが11月20日に掲載した「今後の対応について」：12月以降は基準価格を毎月5円ずつ引き上げることを基本とし、各月第1〜3週に2円・2円・1円と段階的に引き上げる。灯油はガソリンと同額の補助に加え、11月〜3月は輸入灯油の割高分を追加支給（資源エネルギー庁）",
-     "解説記事によると、基準価格は12月10日（木）から174円、17日（木）から175円。2027年1月以降の日程・金額は未発表（くらしデータ 11月14日時点）",
-     "10月30日、政府はレギュラーガソリンの全国平均を12月3日に172円程度、10日に174円程度、17日以降は175円程度とする方針を示した（ANN 10月30日）",
-     "11月13日、政府は予備費から約6,500億円の支出を閣議決定。電気・都市ガスの補助（12月〜2月）に約5,200億円、LPガスと灯油の支援に重点支援地方交付金1,300億円（内容は各自治体が決める）（共同通信／カナロコ 11月13日）",
-     "電気・ガス支援は12月〜2027年2月使用分：電気（低圧）12月1円/kWh・1〜2月4.5円/kWh、都市ガス12月4円/㎥・1〜2月18円/㎥（10月30日 経済産業大臣発表、Selectra）",
-     "税金解説サイトの試算では、基準価格が月5円ずつ上がると灯油18L缶は12月に約90円の負担増（みんなの税金 11月5日）"
-    ],
-    "guess": [
-     "推測：17日の基準価格175円への引き上げで、ガソリン・灯油とも12月下旬にかけてさらに1Lあたり1円程度上がる可能性が高い。1月以降も月5円の引き上げが続けば、冬の間に灯油は少しずつ値上がりすると考えられます",
-     "点数75はこのアプリの判断（据え置き）"
-    ],
-    "id": "fuel-subsidy",
-    "score": 75,
-    "sources": [
-     {
-      "t": "ガソリン補助金の推移（日本の石油備蓄・非公式 12月9日時点）",
-      "u": "https://oilstock.nextlabs.jp/gasoline/subsidy/"
-     },
-     {
-      "t": "政府、ガソリン補助金の縮小開始 月内に1リットル175円（共同通信／熊本日日新聞 12月3日）",
-      "u": "https://kumanichi.com/articles/2064606"
-     },
-     {
-      "t": "ガソリン価格の今後の見通し（補助金レーダー 12月7日更新）",
-      "u": "https://biz-radar.jp/blog/gasoline-kakaku-mitooshi"
-     },
-     {
-      "t": "ガソリンはいつから値上げ？補助金は12月3日から縮小・175円までの日程（くらしデータ 11月14日）",
-      "u": "https://kurashi-data.com/articles/gasoline-neage-itsukara/"
-     },
-     {
-      "t": "ガソリン全国平均価格の推移（資源エネルギー庁 PDF）",
-      "u": "https://nenryo-teigakuhikisage.go.jp/current_graph.pdf"
-     },
-     {
-      "t": "ガソリン169円90銭（共同通信／カナロコ 11月26日）",
-      "u": "https://www.kanaloco.jp/news/economy/article-1323794.html"
-     },
-     {
-      "t": "中東情勢を踏まえた緊急的激変緩和措置（資源エネルギー庁）",
-      "u": "https://nenryo-teigakuhikisage.go.jp/"
-     },
-     {
-      "t": "燃料油激変緩和措置の今後の対応について（資源エネルギー庁 PDF）",
-      "u": "https://nenryo-teigakuhikisage.go.jp/assets/pdf/20261120_燃料油激変緩和措置の今後の対応について.pdf"
-     },
-     {
-      "t": "ガソリン価格、12月3日に「172円程度」（ANN／KSB 10月30日）",
-      "u": "https://news.ksb.co.jp/ann/article/17011415"
-     },
-     {
-      "t": "ガソリン価格など抑制で 予備費1兆1481億円支出決定（NHK 10月30日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261030de68474"
-     },
-     {
-      "t": "冬の電気・ガス支援決定（共同通信／カナロコ 11月13日）",
-      "u": "https://www.kanaloco.jp/news/social/article-1320228.html"
-     },
-     {
-      "t": "電気・ガス補助 12月再開（Selectra 10月30日）",
-      "u": "https://selectra.jp/energy/news/electricity-gas-subsidy-december-2026-restart"
-     }
-    ],
-    "title": "12月10日から補助は1L 23.2円・基準価格174円、17日に175円へ。12月7日のレギュラー全国平均は171.8円（非公式サイトの集計）",
-    "weight": 20
-   },
-   {
-    "cat": "日本政府｜食料",
-    "facts": [
-     "12月11日朝の更新では、12月4日発表（5kg 2,740円）より新しい農林水産省のスーパー店頭価格は確認できていない（次回発表は例年金曜ごろ）",
-     "12月7日、NHKは向こう3か月のコメ価格見通しを示す11月の指数が10月とほぼ同水準で、小売価格の下落が「一服」するとの観測が市場で広がっていると報道（NHK 12月7日、指数の数値は本文を開けず未確認）",
-     "農林水産省の12月4日発表で、11月23〜29日の全国のスーパー約1,000店のコメ平均価格は5kg当たり2,740円。前週比3円安で2週連続の値下がり（熊本日日新聞／共同通信 12月4日）",
-     "農林水産省の27日発表で、11月16〜22日の全国のスーパー約1,000店のコメ平均価格は5kg当たり2,743円。前週比30円安で2週ぶりの値下がり（山陰中央新報、Beloud掲載 11月27日）。銘柄米・ブレンド米の内訳は今回開けた資料では確認できていない",
-     "前週（11月9〜15日）は2,773円で前週比26円高。農水省の担当者は2025年産米の在庫水準が高く「下落傾向には変わりない」と説明していた（共同通信 11月20日）",
-     "10月20日、武部農林水産大臣が政府備蓄米を適正水準の約100万トンへ計画的に回復させると説明（農林水産省）",
-     "令和8年産米の9月の相対取引価格は60kg当たり21,293円で前年同月比42%低下（同）",
-     "10月30日、農林水産省の審議会で備蓄米を10万トン追加で買い戻す方針が正式決定（NHK 10月30日）"
-    ],
-    "guess": [
-     "3,000円を下回る水準が続いている。下落は一服する可能性があるが、家庭の買いだめが必要な状況とは読み取れない（推測）",
-     "点数30はこのアプリの判断（据え置き）"
-    ],
-    "id": "rice",
-    "score": 30,
-    "sources": [
-     {
-      "t": "11月のコメ価格見通し 前月と同水準“価格下落は一服”の観測（NHK 12月7日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261207de87784"
-     },
-     {
-      "t": "コメ5キロ2740円、2週連続値下がり（熊本日日新聞／共同通信 12月4日）",
-      "u": "https://kumanichi.com/articles/2065194"
-     },
-     {
-      "t": "コメ5キロ2743円、2週ぶり値下がり（Beloud／山陰中央新報 11月27日）",
-      "u": "https://www.beloud.com/news/149530930"
-     },
-     {
-      "t": "コメ店頭5キロ2773円（共同通信／OANDA 11月20日）",
-      "u": "https://www.oanda.jp/lab-education/market_news/kn_2026112001001768/"
-     },
-     {
-      "t": "コメ平均価格 5キロ2747円 2週ぶりの値下がり（NHK 11月13日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261113de75624"
-     },
-     {
-      "t": "武部農林水産大臣記者会見概要（農林水産省 10月20日）",
-      "u": "https://www.maff.go.jp/j/press-conf/261020.html"
-     },
-     {
-      "t": "政府備蓄米 追加で買い戻す方針 農水省の審議会で正式決定（NHK 10月30日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261030de68701"
-     }
-    ],
-    "title": "コメ5kg平均2,740円で2週連続の値下がり（12月4日発表）。下落は一服との観測",
-    "weight": 15
-   },
-   {
-    "cat": "天候｜長野県飯田市（関東甲信地方の予報）",
-    "facts": [
-     "12月11日朝の更新では、長野県南部・飯田市の最新の警報・注意報と、12月10日発表の1か月予報を開けず確認できていない（直近で確認できたのは12月8日16時24分現在の濃霧注意報、警報なし）",
-     "12月8日（火）16時24分現在、長野県に警報の発表はなく、飯田市など下伊那地域に濃霧注意報（tenki.jp）。同日3時8分には雷注意報が出ていた（ウェザーニュース）。12月9日朝の最新の発表状況は今回確認できていない",
-     "飯田市を含む長野県の1か月・3か月予報は「関東甲信地方」として一括で発表される（気象庁発表、tenki.jp掲載）",
-     "11月24日14時発表の関東甲信の3か月予報：平均気温「高い」確率 12月60%・1月50%・2月50%。降水量「多い」確率 12月40%・1月50%・2月50%。晴れの日は平年より少ない見込み。次回は12月22日発表（tenki.jp）",
-     "NHKによると、気象庁は関東甲信のこの冬を暖冬傾向としつつ、一時的に寒気の影響で気温の変化が大きくなったり大雪になったりするおそれがあるとしている（NHK 11月24日）",
-     "日本気象協会の解説：エルニーニョ現象が続き東・西日本は気温が高い見込み。太平洋側でも本州の南を低気圧が通ると平地で雪になることがあり、急な寒気の流入に注意（tenki.jp 11月25日）",
-     "12月3日（木）発表の気象庁1か月予報（12月5日〜2027年1月4日）：関東以西は高温傾向で、12月前半は平年よりかなり高い見込み。気象庁は各地に「高温に関する早期天候情報」を発表。東日本の太平洋側の降水量は平年より多い見込み（ウェザーニュース 12月3日）。関東甲信単独の確率の数値は今回確認できていない",
-     "12月3日発表以降の新しい1か月予報は今回確認できていない（次回は通常木曜発表）。3か月予報の次回は12月22日"
-    ],
-    "guess": [
-     "暖かさが続き、雪や路面凍結の心配は小さいとみられる（推測）。南岸低気圧による雪は冬の間に起こりうるため、冬タイヤや停電時の暖房手段の確認はしておくと安心",
-     "点数25はこのアプリの判断（据え置き）"
-    ],
-    "id": "weather",
-    "score": 25,
-    "sources": [
-     {
-      "t": "ウェザーニュース 飯田市の警報・注意報（12月8日）",
-      "u": "https://www.weathernews.jp/onebox/warn/nagano/2020500/"
-     },
-     {
-      "t": "長野県の警報・注意報（tenki.jp）",
-      "u": "https://tenki.jp/bousai/warn/3/23/"
-     },
-     {
-      "t": "関東甲信地方の3か月予報（tenki.jp）",
-      "u": "https://tenki.jp/long/three_month/10300/"
-     },
-     {
-      "t": "関東甲信 この冬は暖冬傾向も 気温変化大きく大雪おそれも（NHK 11月24日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261124de80734"
-     },
-     {
-      "t": "3か月予報 この冬は暖冬・少雪傾向（tenki.jp 11月25日）",
-      "u": "https://tenki.jp/forecaster/gureweather/2026/11/25/41435.html"
-     },
-     {
-      "t": "関東甲信地方の1か月予報（tenki.jp）",
-      "u": "https://tenki.jp/long/10300/"
-     },
-     {
-      "t": "気象庁1か月予報 12月とは思えぬ暖かさ（ウェザーニュース 12月3日）",
-      "u": "https://weathernews.jp/news/202612/030161/"
-     },
-     {
-      "t": "長野県飯田市の天気予報（ウェザーニュース）",
-      "u": "https://weathernews.jp/onebox/tenki/nagano/20205/?tab=2"
-     }
-    ],
-    "title": "最新の警報・注意報は今回確認できず（12月8日時点は濃霧注意報のみ）。12月前半は高温傾向の予報",
-    "weight": 10
-   },
-   {
-    "cat": "地震｜長期評価",
-    "facts": [
-     "気象庁の12月7日の定例発表ページ（第112回評価検討会）で、南海トラフ沿いの大規模地震の発生可能性が平常時と比べて相対的に高まったとみられる特段の変化は観測されていないと評価。12月11日朝の更新では、これより新しい臨時情報・関連解説情報は見当たらない（気象庁。最新一覧ページは今回開けず、検索結果での確認）",
-     "12月7日17時の気象庁「南海トラフ地震関連解説情報」：大規模地震の発生の可能性が平常時と比べて相対的に高まったと考えられる特段の変化は観測されていない。11月8日の愛知県東部の地震（M5.7）はプレート間の固着状況の特段の変化を示すものではないと評価（気象庁）",
-     "同情報では、四国西部（11月3〜7日、16〜26日）と紀伊半島中部〜西部（11月21〜29日）で深部低周波地震（微動）を観測。静岡県西部〜愛知県東部（2022年初頭から）と四国西部（2026年夏ごろから）の地殻変動は長期的ゆっくりすべりによるものとしている。次回の評価検討会は2027年1月8日の予定（気象庁）",
-     "臨時情報は出ていない。気象庁の南海トラフ情報ページ（12月7日朝時点の内容）で最新の臨時情報は2025年1月13日の「調査終了」（気象庁）",
-     "11月8日1時4分ごろ、愛知県東部（深さ41km）でM5.7の地震。最大震度5強（愛知県知多市）。長野県では売木村で震度5弱、飯田市で震度4。津波の心配なし（気象庁、tenki.jp 11月8日）",
-     "NHKによると愛知で震度5強は約30年ぶりで、22人がけが。気象庁は1週間ほど同程度の揺れに注意を呼びかけた（NHK 11月8日）",
-     "11月9日17時の気象庁「南海トラフ地震関連解説情報」：大規模地震の発生の可能性が平常時と比べて相対的に高まったと考えられる特段の変化は観測されていない。10月25日の日向灘の地震（M5.2）と11月8日の愛知県東部の地震（M5.7）は、プレート間の固着状況の特段の変化を示すものではないと評価（気象庁）",
-     "11月9日の気象庁発表によると、次回の評価検討会は12月7日の予定（気象庁）",
-     "気象庁の週間概況（11月20〜26日）では、南海トラフ周辺の監視領域内でM3.5以上の目立った活動はなかった（気象庁 11月27日）",
-     "政府の地震調査委員会が30年以内の確率を「60〜90%程度以上」と「20〜50%」の併記に見直し（2025年）。防災上は高い方の数値の強調が望ましいとしている",
-     "飯田市は南海トラフ地震防災対策推進地域に指定されている（内閣府防災、令和7年7月1日現在の一覧）"
-    ],
-    "guess": [
-     "定例の評価で異常は示されなかった。飯田市は推進地域のため、家具の固定や水・ボンベの点検は引き続き有効（推測）",
-     "点数70はこのアプリの判断（据え置き）"
-    ],
-    "id": "nankai",
-    "score": 70,
-    "sources": [
-     {
-      "t": "南海トラフ地震に関連する情報（定例 12月7日17時、気象庁）",
-      "u": "https://www.data.jma.go.jp/eew/data/nteq/teirei/202612071700_teirei.html"
-     },
-     {
-      "t": "南海トラフ地震に関連する情報（気象庁）",
-      "u": "https://www.data.jma.go.jp/eew/data/nteq"
-     },
-     {
-      "t": "気象庁 南海トラフ地震関連解説情報（12月7日）",
-      "u": "https://www.jma.go.jp/jma/press/2612/07a/nt20261207.html"
-     },
-     {
-      "t": "南海トラフ地震関連解説情報について（気象庁 11月9日）",
-      "u": "https://www.jma.go.jp/jma/press/2611/09a/nt20261109.html"
-     },
-     {
-      "t": "震度5強“南海トラフに特段の影響を及ぼさず”気象庁検討会（NHK 11月9日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261109de73169"
-     },
-     {
-      "t": "愛知で震度5強 22人けが 各地の被害状況（NHK 11月8日）",
-      "u": "https://news.web.nhk/newsweb/na/nd-20261108de72310"
-     },
-     {
-      "t": "愛知県で震度5強の地震 津波の心配なし（tenki.jp 11月8日）",
-      "u": "https://tenki.jp/forecaster/deskpart/2026/11/08/41241.html"
-     },
-     {
-      "t": "南海トラフ地震の確率見直し（JSTサイエンスポータル）",
-      "u": "https://scienceportal.jst.go.jp/stories/20251022_e01/"
-     },
-     {
-      "t": "南海トラフ地震防災対策推進地域 市町村一覧（内閣府防災）",
-      "u": "https://www.bousai.go.jp/jishin/nankai/pdf/nankaitrough_shichouson.pdf"
-     },
-     {
-      "t": "南海トラフ周辺の週間地震活動概況 No.48（気象庁 11月27日 PDF）",
-      "u": "https://www.data.jma.go.jp/eqev/data/gaikyo/weekly/nt/nt20261127_48.pdf"
-     }
-    ],
-    "title": "12月7日の評価は「特段の変化なし」（気象庁）。臨時情報は出ていない。次回評価は1月8日予定",
-    "weight": 20
-   }
-  ],
-  "region": "長野県飯田市",
-  "updatedAt": "2026-12-11T07:00:00+09:00"
- },
+ "history": [
+  {
+   "date": "2026-10-27",
+   "index": 61
+  },
+  {
+   "date": "2026-10-28",
+   "index": 63
+  },
+  {
+   "date": "2026-10-29",
+   "index": 64
+  },
+  {
+   "date": "2026-10-30",
+   "index": 65
+  },
+  {
+   "date": "2026-10-31",
+   "index": 66
+  },
+  {
+   "date": "2026-11-01",
+   "index": 66
+  },
+  {
+   "date": "2026-11-02",
+   "index": 66
+  },
+  {
+   "date": "2026-11-03",
+   "index": 66
+  },
+  {
+   "date": "2026-11-04",
+   "index": 66
+  },
+  {
+   "date": "2026-11-05",
+   "index": 66
+  },
+  {
+   "date": "2026-11-06",
+   "index": 66
+  },
+  {
+   "date": "2026-11-07",
+   "index": 66
+  },
+  {
+   "date": "2026-11-08",
+   "index": 66
+  },
+  {
+   "date": "2026-11-09",
+   "index": 66
+  },
+  {
+   "date": "2026-11-10",
+   "index": 66
+  },
+  {
+   "date": "2026-11-11",
+   "index": 65
+  },
+  {
+   "date": "2026-11-12",
+   "index": 65
+  },
+  {
+   "date": "2026-11-13",
+   "index": 66
+  },
+  {
+   "date": "2026-11-14",
+   "index": 66
+  },
+  {
+   "date": "2026-11-15",
+   "index": 67
+  },
+  {
+   "date": "2026-11-16",
+   "index": 67
+  },
+  {
+   "date": "2026-11-17",
+   "index": 67
+  },
+  {
+   "date": "2026-11-18",
+   "index": 67
+  },
+  {
+   "date": "2026-11-19",
+   "index": 67
+  },
+  {
+   "date": "2026-11-20",
+   "index": 67
+  },
+  {
+   "date": "2026-11-21",
+   "index": 67
+  },
+  {
+   "date": "2026-11-22",
+   "index": 68
+  },
+  {
+   "date": "2026-11-23",
+   "index": 68
+  },
+  {
+   "date": "2026-11-24",
+   "index": 68
+  },
+  {
+   "date": "2026-11-25",
+   "index": 68
+  },
+  {
+   "date": "2026-11-26",
+   "index": 68
+  },
+  {
+   "date": "2026-11-27",
+   "index": 68
+  },
+  {
+   "date": "2026-11-28",
+   "index": 68
+  },
+  {
+   "date": "2026-11-29",
+   "index": 68
+  },
+  {
+   "date": "2026-11-30",
+   "index": 68
+  },
+  {
+   "date": "2026-12-01",
+   "index": 68
+  },
+  {
+   "date": "2026-12-03",
+   "index": 68
+  },
+  {
+   "date": "2026-12-04",
+   "index": 68
+  },
+  {
+   "date": "2026-12-05",
+   "index": 68
+  },
+  {
+   "date": "2026-12-06",
+   "index": 68
+  },
+  {
+   "date": "2026-12-07",
+   "index": 68
+  },
+  {
+   "date": "2026-12-08",
+   "index": 68
+  },
+  {
+   "date": "2026-12-09",
+   "index": 69
+  },
+  {
+   "date": "2026-12-10",
+   "index": 69
+  },
+  {
+   "date": "2026-12-11",
+   "index": 69
+  },
+  {
+   "date": "2026-12-12",
+   "index": 68
+  }
+ ],
  "prices": {
   "buylist": [
    {
@@ -650,11 +427,15 @@
     ]
    },
    {
-    "guess": "再び値下がりし水準も低いため、買い急ぎは不要です。ふだんの備蓄量を保つだけで十分と考えられます",
+    "guess": "3週連続で値下がりし水準も低いため、買い急ぎは不要です。ふだんの備蓄量を保つだけで十分と考えられます",
     "id": "rice",
     "item": "米（買い急ぎは不要）",
     "priority": "低",
     "sources": [
+     {
+      "t": "コメ価格３週連続下落 ５キロ２７０４円―農水省（Beloud／時事通信 12月11日）",
+      "u": "https://www.beloud.com/news/151889179"
+     },
      {
       "t": "コメ5キロ2740円、2週連続値下がり（熊本日日新聞／共同通信 12月4日）",
       "u": "https://kumanichi.com/articles/2065194"
@@ -677,7 +458,7 @@
      }
     ],
     "why": [
-     "農林水産省の12月4日発表で、11月23〜29日のスーパーのコメ平均は5kg 2,740円、2週連続の値下がり（熊本日日新聞／共同通信）",
+     "農林水産省の12月11日発表で、11月30日〜12月6日のスーパーのコメ平均は5kg 2,704円、3週連続の値下がり（時事通信）",
      "令和8年産米の9月の取引価格は前年同月比42%低下（農林水産省 10月20日大臣会見）",
      "NHKは12月7日、コメ価格の下落が「一服」するとの観測が市場で広がっていると報道"
     ]
@@ -685,10 +466,10 @@
   ],
   "hikes": [
    {
-    "date": "2026-12-19",
-    "maker": "ニップン・日清製粉ウェルナ・昭和産業",
     "cat": "小麦粉（業務用）",
+    "date": "2026-12-19",
     "item": "業務用小麦粉（25kg当たり240〜395円。昭和産業は額の記載なし）",
+    "maker": "ニップン・日清製粉ウェルナ・昭和産業",
     "rate": "非公表"
    },
    {
@@ -741,10 +522,10 @@
     "rate": "+2〜23%（2段階。乾麺は1月1日、乾燥袋ラーメン等は3月1日出荷分）"
    },
    {
-    "date": "2027-01-01",
-    "maker": "不二家",
     "cat": "飲料",
+    "date": "2027-01-01",
     "item": "ネクター・レモンスカッシュなど飲料7品",
+    "maker": "不二家",
     "rate": "約7〜14%"
    },
    {
@@ -797,36 +578,44 @@
     "rate": "非公表"
    },
    {
-    "date": "2027-02-01",
-    "maker": "カゴメ",
     "cat": "調味料・飲料",
+    "date": "2027-02-01",
     "item": "トマトケチャップ・ソースなど家庭用147品（業務用含め409品）",
+    "maker": "カゴメ",
     "rate": "家庭用食品 最大13.1%、家庭用飲料 最大14.6%（出荷価格）"
    },
    {
-    "date": "2027-02-01",
-    "maker": "Umios（旧マルハニチロ）",
     "cat": "缶詰・冷凍食品",
+    "date": "2027-02-01",
     "item": "家庭用の冷凍食品・缶詰・ちくわ等",
+    "maker": "Umios（旧マルハニチロ）",
     "rate": "+5〜29%"
    },
    {
-    "date": "2027-02-01",
-    "maker": "味の素冷凍食品",
     "cat": "冷凍食品",
+    "date": "2027-02-01",
     "item": "家庭用冷凍食品",
+    "maker": "味の素冷凍食品",
     "rate": "+6〜15%"
    },
    {
-    "date": "2027-02-01",
-    "maker": "森永乳業",
     "cat": "乳製品・育児用食品",
+    "date": "2027-02-01",
     "item": "ヨーグルト・デザート・アイス・家庭用チーズ・育児用食品など87品",
+    "maker": "森永乳業",
     "rate": "3〜20.7%（希望小売価格の品目）、3.9〜10%（出荷価格の17品）"
    }
   ],
-  "note": "値上げ幅は出荷価格・希望小売価格・店頭想定など基準が異なり、単純に比べられません。店頭価格が変わる時期はお店によって違います。一覧は値上げ情報のまとめサイト（各社発表に基づく）から引用しています。 一覧は今日以降に実施されるものだけを載せています（20件を超える分は省略）。値上げ一覧サイトの2026年12月・2027年1月・2月分は12月5〜7日に取得された内容（12月9日〜11日朝は同サイトを開けず再確認できていません）を載せています（一部は省略）。食品の消費税1%への引き下げ法案が成立すれば2027年4月から食品の税込価格が下がる見込みのため、長期の買いだめは控えめで十分と考えられます（推測）。帝国データバンクも4月以降は値上げしにくい環境になる可能性が高いとしています（11月30日）。",
+  "note": "値上げ幅は出荷価格・希望小売価格・店頭想定など基準が異なり、単純に比べられません。店頭価格が変わる時期はお店によって違います。一覧は値上げ情報のまとめサイト（各社発表に基づく）から引用しています。 一覧は今日以降に実施されるものだけを載せています（20件を超える分は省略）。値上げ一覧サイトの2026年12月・2027年1月・2月分は12月5〜7日に取得された内容（12月9日〜12日朝は同サイトを開けず再確認できていません）を載せています（一部は省略）。食品の消費税1%への引き下げ法案は12月11日に参院特別委員会で否決されましたが、本会議で可決されるなどして成立すれば2027年4月から食品の税込価格が下がる見込みのため、長期の買いだめは控えめで十分と考えられます（推測）。帝国データバンクも4月以降は値上げしにくい環境になる可能性が高いとしています（11月30日）。",
   "sources": [
+   {
+    "t": "コメ価格３週連続下落（Beloud／時事通信 12月11日）",
+    "u": "https://www.beloud.com/news/151889179"
+   },
+   {
+    "t": "消費税1%法案、参院特別委で否決（OANDAラボ 12月11日）",
+    "u": "https://www.oanda.jp/lab-education/market_news/20261211_food_tax_senate_vote/"
+   },
    {
     "t": "消費税・支援金法案に関する特別委員会経過（参議院公報 12月9日分まで）",
     "u": "https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/ke2700442.htm"
@@ -1289,8 +1078,9 @@
    }
   ],
   "summary": [
-   "ガソリン・灯油の補助は12月10日〜16日が1L当たり23.2円（前週24.2円）、基準価格174円。12月7日調査のレギュラー全国平均は171.8円/L。17日から基準価格175円（資源エネルギー庁資料をもとにした非公式サイトの掲載、12月9日時点）",
-   "食品の消費税を8%から1%に下げる法案（2027年4月1日〜2029年3月31日）は参院の特別委員会で審議中。12月9日（水）の第10回委員会でも質疑で、採決の記載はない（参議院公報）。会期末は12月12日。12月11日朝時点で成立は確認できていない",
+   "食品の消費税を8%から1%に下げる法案（2027年4月〜）は、12月11日夜の参院特別委員会で1票差で否決。与党は本会議での可決をめざし、採決は14日（月）以降の見通し。会期は衆院の議決で12月23日まで延長。本会議で否決されても衆院の3分の2以上で再可決すれば成立する（OANDAラボ 12月11日）。12月12日朝時点で成立は確認できていない",
+   "コメは5kg平均2,704円で前週比36円安、3週連続の値下がり（11月30日〜12月6日分、農林水産省 12月11日発表、時事通信）",
+   "ガソリン・灯油の補助は12月10日〜16日が1L当たり23.2円（前週24.2円）、基準価格174円。17日から175円。1月以降も毎月5円引き上げの方針で終了時期は未定（資源エネルギー庁資料をもとにした非公式サイト、Selectra 12月4日）",
    "ホルムズ海峡は「閉鎖」284日目、ブレントは90ドル前後（straits.live 12月10日）。フジャイラ周辺の攻撃で日本の大型タンカー2隻が引き返したと報道（gCaptain／Bloomberg 12月10日）",
    "森永乳業がヨーグルト・デザート・アイス・家庭用チーズ・育児用食品など87品を2027年2月1日出荷分から値上げ。希望小売価格の品目は3〜20.7%（9〜385円）、出荷価格の17品は3.9〜10%（食品新聞 12月9日）",
    "中部電力ミライズの2027年1月分（12月使用分）は政府支援で燃料費調整単価が低圧1円/kWh値引き。Selectraの集計では標準家庭（260kWh）は12月分9,920円→1月分9,660円（▲260円）。2〜3月分（1〜2月使用分）は値引きが4.5円/kWhに拡大（中部電力ミライズ 11月27日、Selectra 11月28日）",
@@ -1305,192 +1095,416 @@
    "資源エネルギー庁が20日に掲載した資料では、12月以降は基準価格を毎月5円ずつ引き上げ、各月第1〜3週に2円・2円・1円と段階的に上げることが基本。灯油は同額補助に加え11月〜3月は輸入灯油の割高分を追加支給（資源エネルギー庁）",
    "11月13日、政府は予備費から約6,500億円の支出を閣議決定。LPガスと灯油の支援には重点支援地方交付金1,300億円を充て、具体的な内容は各自治体が決める（共同通信／カナロコ 11月13日）",
    "中部電力ミライズの12月分の燃料費調整は前月比+1.05円/kWhで大手10社中最大、260kWh使用で月約273円の負担増（Selectra 10月30日）。規制料金は上限で算定（中部電力ミライズ 10月29日）",
-   "電気・ガス支援は12月〜2027年2月使用分：電気（低圧）12月1円/kWh・1〜2月4.5円/kWh、都市ガス12月4円/㎥・1〜2月18円/㎥。11月使用分は補助なし（10月30日 経済産業大臣発表、Selectra）",
-   "コメは5kg平均2,740円で前週比3円安、2週連続の値下がり（11月23〜29日分、農林水産省 12月4日発表、熊本日日新聞／共同通信）",
-   "値上げ一覧サイトの2027年1月分は24件（判明分で約192品目）。食品以外では佐川急便の飛脚宅配便が1月1日から平均約13.8%、au光の対象プランが月330円（税込）値上げ（neage-tracker 2027年1月）"
+   "電気・ガス支援は12月〜2027年2月使用分：電気（低圧）12月1円/kWh・1〜2月4.5円/kWh、都市ガス12月4円/㎥・1〜2月18円/㎥。11月使用分は補助なし（10月30日 経済産業大臣発表、Selectra）"
   ],
-  "updatedAt": "2026-12-11T07:00:00+09:00"
+  "updatedAt": "2026-12-12T07:00:00+09:00"
  },
- "history": [
-  {
-   "date": "2026-10-27",
-   "index": 61
-  },
-  {
-   "date": "2026-10-28",
-   "index": 63
-  },
-  {
-   "date": "2026-10-29",
-   "index": 64
-  },
-  {
-   "date": "2026-10-30",
-   "index": 65
-  },
-  {
-   "date": "2026-10-31",
-   "index": 66
-  },
-  {
-   "date": "2026-11-01",
-   "index": 66
-  },
-  {
-   "date": "2026-11-02",
-   "index": 66
-  },
-  {
-   "date": "2026-11-03",
-   "index": 66
-  },
-  {
-   "date": "2026-11-04",
-   "index": 66
-  },
-  {
-   "date": "2026-11-05",
-   "index": 66
-  },
-  {
-   "date": "2026-11-06",
-   "index": 66
-  },
-  {
-   "date": "2026-11-07",
-   "index": 66
-  },
-  {
-   "date": "2026-11-08",
-   "index": 66
-  },
-  {
-   "date": "2026-11-09",
-   "index": 66
-  },
-  {
-   "date": "2026-11-10",
-   "index": 66
-  },
-  {
-   "date": "2026-11-11",
-   "index": 65
-  },
-  {
-   "date": "2026-11-12",
-   "index": 65
-  },
-  {
-   "date": "2026-11-13",
-   "index": 66
-  },
-  {
-   "date": "2026-11-14",
-   "index": 66
-  },
-  {
-   "date": "2026-11-15",
-   "index": 67
-  },
-  {
-   "date": "2026-11-16",
-   "index": 67
-  },
-  {
-   "date": "2026-11-17",
-   "index": 67
-  },
-  {
-   "date": "2026-11-18",
-   "index": 67
-  },
-  {
-   "date": "2026-11-19",
-   "index": 67
-  },
-  {
-   "date": "2026-11-20",
-   "index": 67
-  },
-  {
-   "date": "2026-11-21",
-   "index": 67
-  },
-  {
-   "date": "2026-11-22",
-   "index": 68
-  },
-  {
-   "date": "2026-11-23",
-   "index": 68
-  },
-  {
-   "date": "2026-11-24",
-   "index": 68
-  },
-  {
-   "date": "2026-11-25",
-   "index": 68
-  },
-  {
-   "date": "2026-11-26",
-   "index": 68
-  },
-  {
-   "date": "2026-11-27",
-   "index": 68
-  },
-  {
-   "date": "2026-11-28",
-   "index": 68
-  },
-  {
-   "date": "2026-11-29",
-   "index": 68
-  },
-  {
-   "date": "2026-11-30",
-   "index": 68
-  },
-  {
-   "date": "2026-12-01",
-   "index": 68
-  },
-  {
-   "date": "2026-12-03",
-   "index": 68
-  },
-  {
-   "date": "2026-12-04",
-   "index": 68
-  },
-  {
-   "date": "2026-12-05",
-   "index": 68
-  },
-  {
-   "date": "2026-12-06",
-   "index": 68
-  },
-  {
-   "date": "2026-12-07",
-   "index": 68
-  },
-  {
-   "date": "2026-12-08",
-   "index": 68
-  },
-  {
-   "date": "2026-12-09",
-   "index": 69
-  },
-  {
-   "date": "2026-12-10",
-   "index": 69
-  },
-  {
-   "date": "2026-12-11",
-   "index": 69
-  }
- ]
+ "report": {
+  "factors": [
+   {
+    "cat": "世界｜中東・エネルギー",
+    "facts": [
+     "12月11日（金）、イラン革命防衛隊海軍は、位置発信装置を切りイランの航行規則に従わなかった石油タンカー2隻が「この2時間で」海峡で機雷に触れ炎上したと国営テレビで発表。1隻はオマーン沖のガナム島の北、もう1隻は海峡東部。船名・船籍・死傷者は示されず、ロイターは確認できないとした（Eastern Herald 12月11日、Al Jazeera 12月11日）",
+     "12月11日（金）早朝、イラン海軍は、10日23時ごろ発信装置を切って海峡東側の立入禁止区域に入ったタンカー3隻のうち1隻が機雷に触れて炎上・停止し、2隻は湾内へ引き返したと発表。海事当局による確認はない（GSM Global／Anadolu 12月11日、Trend 12月11日）",
+     "今週ロンドンで米中央軍が開いた2日間の会合で、米政府当局者が船主・石油トレーダーに海峡の通航を増やすよう要請。米側は約96%の船が無傷で通過と説明する一方、業界側からは「1日1隻が被弾している」との声（Lloyd's List）。FTによると今年イランが攻撃した船は130隻超（World Today News 12月11日の各社報道まとめ）",
+     "IMF PortWatchの集計で、12月6日までの1週間のタンカー通航は1日平均0.4隻（Strategic Energy Map経由、Eastern Herald 12月11日）。12月11日・12日のstraits.live（通航状況）は今回開けず、最新の日数・通航数・ブレント価格は確認できていない",
+     "12月10日（木）のBloomberg（gCaptain掲載）：フジャイラ・ソハール向けの少なくとも6隻がオマーン湾・アラビア海で待機。フジャイラ沖の停泊船は12月3〜6日に40隻超減ったが、なお約120隻（JMIC）。この1週間でフジャイラ周辺の複数の船が攻撃され、日本の大型タンカー2隻が引き返したと報道（gCaptain／Bloomberg 12月10日）",
+     "12月9日（水）、米中央軍（CENTCOM）はロンドンの会合で、夏以降約4,500隻の商船が米軍の「保護」の下で海峡を通過したと説明（保護の中身は定義されていない）。12月4〜9日にイランの機雷敷設用ドローン2機を破壊したとしている（House of Saud 12月10日）",
+     "JMICは12月6日、オマーン湾の脅威レベルを「SUBSTANTIAL」に引き上げ、ホルムズ海峡は「SEVERE」のまま。マースクはフジャイラは「もはや確実に安全とはいえない」と警告（House of Saud 12月10日）",
+     "straits.live（12月10日0時UTC確認）：海峡は「閉鎖」284日目（2月28日から）。IMF PortWatchの直近値（12月6日）で通航2隻（通常は1日約85隻、AIS発信船のみ）。ブレントは90.11ドル（24時間で-0.62%）。12月9日、米国はイランの石油取引を助けた海運ネットワークに制裁を科したと掲載",
+     "12月9日（水）、イラン海軍は、警告を無視し位置発信装置を切って立入禁止区域に入った石油タンカー1隻が、海峡東部で機雷に触れて火災を起こし停止したと発表。船名・乗員・積み荷・死傷者の情報はない（Anadolu／anews 12月9日）",
+     "12月9日（水）、革命防衛隊海軍は、発信装置を切って瀬取り（船から船への原油移送）をしていた石油タンカー2隻が海峡東部で機雷に触れて炎上したと主張（Press TV 12月9日）。straits.liveは海事当局による確認はないとしている",
+     "straits.live（12月9日21時UTC更新）：海峡の状態は「閉鎖」で284日目。IMF PortWatchの暫定値では12月6日の商業通航は2隻（通常は1日約85隻、AIS発信船のみ）。ブレント先物は89.83ドル（24時間で-0.95%、約15分遅れの値）",
+     "新華社の12月9日の解説：CBSがKplerを引用して11月1〜27日に少なくとも19隻が攻撃されたと報道。米中央軍は12月4日、ここ数か月で4,000隻超の商船が米軍の保護下で通過したと発表。2025年は1日約2,000万バレルの原油・石油製品が海峡を通過（IEA）（新華社 12月9日）"
+    ],
+    "guess": [
+     "推測：イラン側の機雷被害の主張が12月11日も続き、米側の通航要請にもかかわらず業界は慎重なため、通航がほぼ止まった状態は当面続く可能性が高いと考えられます",
+     "点数95はこのアプリの判断（据え置き）"
+    ],
+    "id": "hormuz",
+    "score": 95,
+    "sources": [
+     {
+      "t": "IRGC says two more oil tankers struck mines in Strait of Hormuz（Eastern Herald 12月11日）",
+      "u": "https://easternherald.com/2026/12/11/irgc-says-two-more-oil-tankers-struck-mines-in-strait-of-hormuz-neither-ship-identified/"
+     },
+     {
+      "t": "Iran war live: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz（Al Jazeera 12月11日）",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+     },
+     {
+      "t": "Iran says a tanker hit a mine east of Hormuz as two others turned back（GSM Global 12月11日）",
+      "u": "https://gsmglobalnews.com/article/d20261211-hormuztanker1.html"
+     },
+     {
+      "t": "Oil tanker strikes sea mine in Strait of Hormuz（Trend 12月11日）",
+      "u": "https://www.trend.az/world/4256311.html"
+     },
+     {
+      "t": "US Officials Urge Increased Tanker Transit Through Strait of Hormuz（World Today News 12月11日）",
+      "u": "https://www.world-today-news.com/us-officials-urge-increased-tanker-transit-through-strait-of-hormuz/"
+     },
+     {
+      "t": "Strait of Hormuz 通航状況（straits.live 12月10日0時UTC確認）",
+      "u": "https://straits.live/"
+     },
+     {
+      "t": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz（House of Saud 12月10日）",
+      "u": "https://houseofsaud.com/iran-hormuz-tanker-escorts-dec9/"
+     },
+     {
+      "t": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz（gCaptain／Bloomberg 12月10日）",
+      "u": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+     },
+     {
+      "t": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz（anews／Anadolu 12月9日）",
+      "u": "https://www.anews.com.tr/middle-east/2026/12/09/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz"
+     },
+     {
+      "t": "Non-compliant oil tanker catches fire after striking naval mine（Press TV 12月9日・イラン国営系）",
+      "u": "https://www.presstv.co.uk/Detail/2026/12/09/782740/non-compliant-oil-tanker-catches-fire-after-striking-naval-mine-in-strait-of-hormuz-navy"
+     },
+     {
+      "t": "Explainer: What's behind frequent tanker attacks in Strait of Hormuz（新華社 12月9日）",
+      "u": "https://english.news.cn/20261209/ffda7e9a027e4e4fbbaa493b23f0a4e1/c.html"
+     },
+     {
+      "t": "Qatar Accuses Iran After LNG Carrier Struck in Hormuz（HNGN 12月8日）",
+      "u": "https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm"
+     }
+    ],
+    "title": "12月9日、CENTCOMは夏以降約4,500隻が米軍の保護下で通過と説明。イラン側は同日もタンカーの爆発・機雷被害を主張（独立確認なし）。海峡は「閉鎖」284日目",
+    "weight": 25
+   },
+   {
+    "cat": "世界｜各国政府の交渉",
+    "facts": [
+     "ベッセント財務長官は、イランの石油輸出を助けるネットワークへの取り締まりを「Operation Economic Outcast」の次の段階で強化すると警告（Iran International の報道を World Today News 12月11日が引用）",
+     "ライト米エネルギー長官は、ロンドンでの会合で海運業界と米軍の連携強化を求め、燃料価格は下がったが「まだかなり下がる余地がある」と述べた（Bloomberg の報道を World Today News 12月11日が引用）",
+     "アラグチ外相は米国との直接の連絡はなく仲介者経由のみとし、「1日目に米国が7つの要求を満たし、2日目にイランが海峡を再開する」案を示している。米国が受け入れたとの報道は今回開いた記事にはない（TLDR Daily News 12月9日、GSM Global 12月11日の時系列）",
+     "12月11日、イラン政府報道官は燃料節約と感冒対策のため土曜を休日にすると発表。少なくとも5州で学校・大学が12月21日まで休校（Al Jazeera 12月11日）",
+     "IranWire（12月8日）によると、アラグチ外相は7日公開のインタビューで「イスラマバードでの合意（覚書）はもはや議題にない」とし、米中間選挙前に仲介者を通じて新提案を出したと説明。条件は「戦争が再発しないという信頼できる保証」で、米国が要求を受け入れれば海峡は「直ちに再開」すると述べた（IranWire 12月8日）",
+     "同インタビューでアラグチ外相は、現状を「戦争でも平和でもない」と表現し、海峡での偶発的な軍事衝突が戦争再開につながりうると警告（IranWire 12月8日）",
+     "12月9日（水）、米国はイランの石油取引を助けた海運関係者のネットワークに制裁。米国は制裁と海上封鎖でイランの石油輸出は止まったとしている（straits.live 12月9日22時の項）",
+     "12月9日、国連で80か国がホルムズ海峡の再開を求めたと straits.live が掲載（見出しのみ確認、詳細は未確認）",
+     "12月7日（月）公開の米番組（タッカー・カールソン・ショー）で、イランのアラグチ外相は米国との直接の連絡をやめ「すべて仲介者を通す」と発言。一方でバンス副大統領のチームとは外交を続ける可能性があるとした（NewsCubby 12月8日）",
+     "カタール首相顧問のアンサリ氏はAPに対し、6月の覚書は崩れ、仲介国は別の提案を準備中で数週間以内に示せる可能性があると述べた。12月8日夜（米東部時間）時点で交渉の日程は決まっていない（NewsCubby 12月8日）",
+     "米当局者はAxios（12月4日）に「米国とイランは現在、交渉も協議もしていない」と述べた（NewsCubby 12月8日による引用）",
+     "12月7日（月）、イラン原子力庁のエスラミ長官は国営テレビで、最高指導者モジタバ・ハメネイ師は核交渉を許可していないと述べた。IAEAはイラン国内で査察を行っていないと報じられた（Gulf News 12月8日、HNGN 12月8日）"
+    ],
+    "guess": [
+     "推測：米国は制裁強化を続け、イランは条件付きの再開案を維持しており、近いうちに合意に至る見通しは立ちにくいと考えられます",
+     "点数88はこのアプリの判断（据え置き）"
+    ],
+    "id": "diplomacy",
+    "score": 88,
+    "sources": [
+     {
+      "t": "US Officials Urge Increased Tanker Transit Through Strait of Hormuz（World Today News 12月11日）",
+      "u": "https://www.world-today-news.com/us-officials-urge-increased-tanker-transit-through-strait-of-hormuz/"
+     },
+     {
+      "t": "Iranian FM Araghchi Warns of Sudden Conflict, Rejects Direct US Talks（TLDR Daily News 12月9日）",
+      "u": "https://tldrdailynews.com/news/world/international-relations/iranian-fm-araghchi-warns-of-sudden-conflict-rejects-direct-us-talks-amid-hormuz-standoff-aaivwky5-o"
+     },
+     {
+      "t": "Iran war live（Al Jazeera 12月11日）",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+     },
+     {
+      "t": "Iran says a tanker hit a mine east of Hormuz（GSM Global 12月11日）",
+      "u": "https://gsmglobalnews.com/article/d20261211-hormuztanker1.html"
+     },
+     {
+      "t": "Strait of Hormuz 通航状況（straits.live 12月10日0時UTC確認）",
+      "u": "https://straits.live/"
+     },
+     {
+      "t": "Araghchi Says Iran Is Open to Continuing Talks With JD Vance's Team（IranWire 12月8日）",
+      "u": "https://iranwire.com/en/news/161309-araghchi-says-iran-is-open-to-continuing-talks-with-jd-vances-team/"
+     },
+     {
+      "t": "Iran says it cut direct U.S. contact but is open to Vance talks（NewsCubby 12月8日）",
+      "u": "https://www.newscubby.com/briefings/iran-direct-us-contact-vance-talks-december-2026"
+     },
+     {
+      "t": "Qatar Accuses Iran After LNG Carrier Struck in Hormuz（HNGN 12月8日）",
+      "u": "https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm"
+     },
+     {
+      "t": "Middle East conflict: Iran supreme leader yet to approve nuclear talks as two tankers report incidents in Strait of Hormuz（Gulf News 12月8日）",
+      "u": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+     },
+     {
+      "t": "ABC News Iran live updates（12月6〜7日）",
+      "u": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+     },
+     {
+      "t": "Al Jazeera Iran war live（12月7日）",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
+     },
+     {
+      "t": "The National（12月7日）Iran workers face inflation tsunami",
+      "u": "https://www.thenationalnews.com/news/gulf/2026/12/07/iran-workers-face-inflation-tsunami-as-us-blockade-bites/"
+     }
+    ],
+    "title": "アラグチ外相「イスラマバード合意はもはや議題にない」。米国は12月9日に追加制裁。交渉日程は決まっていない",
+    "weight": 10
+   },
+   {
+    "cat": "日本政府｜燃料",
+    "facts": [
+     "12月12日朝の更新では、12月10日〜16日分（1L 23.2円、基準価格174円）より新しい補助額は確認できていない（次回は17日から基準価格175円の予定）",
+     "NRI木内登英氏のコラム（12月3日）：毎月5円の引き上げを4月まで続け基準価格195円に達すると仮定すると、原油が横ばいなら補助の基金（11月末で約9,500億円と試算）は春まで持つが、原油が上がれば2月中にも底をつく可能性。CPIを0.3%ポイント程度押し上げると試算（NRI 12月3日、試算は筆者によるもの）",
+     "12月10日（木）〜16日（水）の補助はガソリン・軽油・灯油とも1L当たり23.2円（前週24.2円）、基準価格は174.0円（前週172.0円）。12月7日調査のレギュラー全国平均は171.8円/L、補助がない場合は196.0円（いずれも資源エネルギー庁資料をもとにした非公式サイト「日本の石油備蓄」の掲載、12月9日時点）",
+     "同サイトでは、1月以降の基準価格と補助の終了時期はまだ公表されていない（12月7日時点）。12月11日朝の更新でも資源エネルギー庁の特設サイトは開けず、公式資料で直接確認はできていない",
+     "12月3日（木）、政府はガソリン補助の段階的な縮小を開始。基準価格を3日172円、10日174円、17日175円へ引き上げ、月内に計5円縮小。春に向けて毎月5円ずつ引き上げる方針。補助の基金残高は10月末で約2,700億円（共同通信／熊本日日新聞 12月3日）",
+     "補助金情報サイトによると、1月以降の基準価格と補助の終了時期は未発表。補助額は毎週水曜ごろ資源エネルギー庁の特設サイトで公表される（補助金レーダー 12月7日更新）",
+     "11月30日（月）時点の全国平均：レギュラーガソリン170.0円/L（前週比+0.1円）、軽油159.5円/L、灯油144.3円/L（資源エネルギー庁 PDF）。18L換算は約2,597円（1L価格×18で計算、公式の18L値は今回開けたページでは確認できていない）",
+     "12月3日（木）〜9日（水）の補助はガソリン・軽油・灯油とも1L当たり24.2円（前週27.3円）。算定の基準価格は172.0円（資源エネルギー庁 PDF）",
+     "資源エネルギー庁のPDFでは、ガソリンの暫定税率廃止は12月31日、軽油は4月1日と表示されている（資源エネルギー庁 PDF）",
+     "同サイトが11月20日に掲載した「今後の対応について」：12月以降は基準価格を毎月5円ずつ引き上げることを基本とし、各月第1〜3週に2円・2円・1円と段階的に引き上げる。灯油はガソリンと同額の補助に加え、11月〜3月は輸入灯油の割高分を追加支給（資源エネルギー庁）",
+     "解説記事によると、基準価格は12月10日（木）から174円、17日（木）から175円。2027年1月以降の日程・金額は未発表（くらしデータ 11月14日時点）",
+     "10月30日、政府はレギュラーガソリンの全国平均を12月3日に172円程度、10日に174円程度、17日以降は175円程度とする方針を示した（ANN 10月30日）"
+    ],
+    "guess": [
+     "推測：17日の基準価格175円への引き上げで、ガソリン・灯油とも12月下旬にかけてさらに1Lあたり1円程度上がる可能性が高い。1月以降も月5円の引き上げが続けば、冬の間に灯油は少しずつ値上がりすると考えられます",
+     "点数75はこのアプリの判断（据え置き）"
+    ],
+    "id": "fuel-subsidy",
+    "score": 75,
+    "sources": [
+     {
+      "t": "ガソリン補助金の縮小が始まる（NRI 木内登英 12月3日）",
+      "u": "https://www.nri.com/jp/media/column/kiuchi/20261203_3.html"
+     },
+     {
+      "t": "灯油補助の縮小と電気・ガス値引き（Selectra 12月4日）",
+      "u": "https://selectra.jp/energy/news/kerosene-subsidy-cut-electricity-gas-discount-winter-2026"
+     },
+     {
+      "t": "ガソリン補助金の推移（日本の石油備蓄・非公式 12月9日時点）",
+      "u": "https://oilstock.nextlabs.jp/gasoline/subsidy/"
+     },
+     {
+      "t": "政府、ガソリン補助金の縮小開始 月内に1リットル175円（共同通信／熊本日日新聞 12月3日）",
+      "u": "https://kumanichi.com/articles/2064606"
+     },
+     {
+      "t": "ガソリン価格の今後の見通し（補助金レーダー 12月7日更新）",
+      "u": "https://biz-radar.jp/blog/gasoline-kakaku-mitooshi"
+     },
+     {
+      "t": "ガソリンはいつから値上げ？補助金は12月3日から縮小・175円までの日程（くらしデータ 11月14日）",
+      "u": "https://kurashi-data.com/articles/gasoline-neage-itsukara/"
+     },
+     {
+      "t": "ガソリン全国平均価格の推移（資源エネルギー庁 PDF）",
+      "u": "https://nenryo-teigakuhikisage.go.jp/current_graph.pdf"
+     },
+     {
+      "t": "ガソリン169円90銭（共同通信／カナロコ 11月26日）",
+      "u": "https://www.kanaloco.jp/news/economy/article-1323794.html"
+     },
+     {
+      "t": "中東情勢を踏まえた緊急的激変緩和措置（資源エネルギー庁）",
+      "u": "https://nenryo-teigakuhikisage.go.jp/"
+     },
+     {
+      "t": "燃料油激変緩和措置の今後の対応について（資源エネルギー庁 PDF）",
+      "u": "https://nenryo-teigakuhikisage.go.jp/assets/pdf/20261120_燃料油激変緩和措置の今後の対応について.pdf"
+     },
+     {
+      "t": "ガソリン価格、12月3日に「172円程度」（ANN／KSB 10月30日）",
+      "u": "https://news.ksb.co.jp/ann/article/17011415"
+     },
+     {
+      "t": "ガソリン価格など抑制で 予備費1兆1481億円支出決定（NHK 10月30日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261030de68474"
+     }
+    ],
+    "title": "12月10日から補助は1L 23.2円・基準価格174円、17日に175円へ。12月7日のレギュラー全国平均は171.8円（非公式サイトの集計）",
+    "weight": 20
+   },
+   {
+    "cat": "日本政府｜食料",
+    "facts": [
+     "農林水産省の12月11日発表で、11月30日〜12月6日の全国のスーパーのコメ平均価格は5kg当たり2,704円。前週比36円安で3週連続の値下がり。前年同期より1,617円安い（Beloud／時事通信 12月11日）",
+     "12月11日朝の更新では、12月4日発表（5kg 2,740円）より新しい農林水産省のスーパー店頭価格は確認できていない（次回発表は例年金曜ごろ）",
+     "12月7日、NHKは向こう3か月のコメ価格見通しを示す11月の指数が10月とほぼ同水準で、小売価格の下落が「一服」するとの観測が市場で広がっていると報道（NHK 12月7日、指数の数値は本文を開けず未確認）",
+     "農林水産省の12月4日発表で、11月23〜29日の全国のスーパー約1,000店のコメ平均価格は5kg当たり2,740円。前週比3円安で2週連続の値下がり（熊本日日新聞／共同通信 12月4日）",
+     "農林水産省の27日発表で、11月16〜22日の全国のスーパー約1,000店のコメ平均価格は5kg当たり2,743円。前週比30円安で2週ぶりの値下がり（山陰中央新報、Beloud掲載 11月27日）。銘柄米・ブレンド米の内訳は今回開けた資料では確認できていない",
+     "前週（11月9〜15日）は2,773円で前週比26円高。農水省の担当者は2025年産米の在庫水準が高く「下落傾向には変わりない」と説明していた（共同通信 11月20日）",
+     "10月20日、武部農林水産大臣が政府備蓄米を適正水準の約100万トンへ計画的に回復させると説明（農林水産省）",
+     "令和8年産米の9月の相対取引価格は60kg当たり21,293円で前年同月比42%低下（同）",
+     "10月30日、農林水産省の審議会で備蓄米を10万トン追加で買い戻す方針が正式決定（NHK 10月30日）"
+    ],
+    "guess": [
+     "3週連続で値下がりし、2,700円前後と低い水準。家庭で買いだめが必要な状況とは読み取れない（推測）",
+     "点数28はこのアプリの判断（前回30から2点下げ）"
+    ],
+    "id": "rice",
+    "score": 28,
+    "sources": [
+     {
+      "t": "コメ価格３週連続下落 ５キロ２７０４円―農水省（Beloud／時事通信 12月11日）",
+      "u": "https://www.beloud.com/news/151889179"
+     },
+     {
+      "t": "11月のコメ価格見通し 前月と同水準“価格下落は一服”の観測（NHK 12月7日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261207de87784"
+     },
+     {
+      "t": "コメ5キロ2740円、2週連続値下がり（熊本日日新聞／共同通信 12月4日）",
+      "u": "https://kumanichi.com/articles/2065194"
+     },
+     {
+      "t": "コメ5キロ2743円、2週ぶり値下がり（Beloud／山陰中央新報 11月27日）",
+      "u": "https://www.beloud.com/news/149530930"
+     },
+     {
+      "t": "コメ店頭5キロ2773円（共同通信／OANDA 11月20日）",
+      "u": "https://www.oanda.jp/lab-education/market_news/kn_2026112001001768/"
+     },
+     {
+      "t": "コメ平均価格 5キロ2747円 2週ぶりの値下がり（NHK 11月13日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261113de75624"
+     },
+     {
+      "t": "武部農林水産大臣記者会見概要（農林水産省 10月20日）",
+      "u": "https://www.maff.go.jp/j/press-conf/261020.html"
+     },
+     {
+      "t": "政府備蓄米 追加で買い戻す方針 農水省の審議会で正式決定（NHK 10月30日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261030de68701"
+     }
+    ],
+    "title": "コメ5kg平均2,740円で2週連続の値下がり（12月4日発表）。下落は一服との観測",
+    "weight": 15
+   },
+   {
+    "cat": "天候｜長野県飯田市（関東甲信地方の予報）",
+    "facts": [
+     "12月10日14時30分発表の関東甲信地方の1か月予報（12月12日〜）：平均気温「高い」70%、降水量「多い」60%、日照時間「少ない」60%。1週目・2週目は気温「高い」70%、3〜4週目（12月26日〜）は60%。平年に比べ晴れの日が少ない見込み。次回は12月17日（3か月予報は22日）（tenki.jp）",
+     "12月12日朝の更新では、長野県南部・飯田市の最新の警報・注意報は開けず確認できていない（直近で確認できたのは12月8日16時24分現在の濃霧注意報、警報なし）",
+     "12月8日（火）16時24分現在、長野県に警報の発表はなく、飯田市など下伊那地域に濃霧注意報（tenki.jp）。同日3時8分には雷注意報が出ていた（ウェザーニュース）。12月9日朝の最新の発表状況は今回確認できていない",
+     "飯田市を含む長野県の1か月・3か月予報は「関東甲信地方」として一括で発表される（気象庁発表、tenki.jp掲載）",
+     "11月24日14時発表の関東甲信の3か月予報：平均気温「高い」確率 12月60%・1月50%・2月50%。降水量「多い」確率 12月40%・1月50%・2月50%。晴れの日は平年より少ない見込み。次回は12月22日発表（tenki.jp）",
+     "NHKによると、気象庁は関東甲信のこの冬を暖冬傾向としつつ、一時的に寒気の影響で気温の変化が大きくなったり大雪になったりするおそれがあるとしている（NHK 11月24日）",
+     "日本気象協会の解説：エルニーニョ現象が続き東・西日本は気温が高い見込み。太平洋側でも本州の南を低気圧が通ると平地で雪になることがあり、急な寒気の流入に注意（tenki.jp 11月25日）",
+     "12月3日（木）発表の気象庁1か月予報（12月5日〜2027年1月4日）：関東以西は高温傾向で、12月前半は平年よりかなり高い見込み。気象庁は各地に「高温に関する早期天候情報」を発表。東日本の太平洋側の降水量は平年より多い見込み（ウェザーニュース 12月3日）。関東甲信単独の確率の数値は今回確認できていない"
+    ],
+    "guess": [
+     "年末にかけても暖かい予報で、雪や路面凍結の心配は小さいとみられる（推測）。雨が多めの予報のため、南岸低気圧による雪は冬の間に起こりうる。冬タイヤや停電時の暖房手段の確認はしておくと安心",
+     "点数25はこのアプリの判断（据え置き）"
+    ],
+    "id": "weather",
+    "score": 25,
+    "sources": [
+     {
+      "t": "関東甲信地方の1か月予報（tenki.jp 12月10日発表）",
+      "u": "https://tenki.jp/long/10300/"
+     },
+     {
+      "t": "ウェザーニュース 飯田市の警報・注意報（12月8日）",
+      "u": "https://www.weathernews.jp/onebox/warn/nagano/2020500/"
+     },
+     {
+      "t": "長野県の警報・注意報（tenki.jp）",
+      "u": "https://tenki.jp/bousai/warn/3/23/"
+     },
+     {
+      "t": "関東甲信地方の3か月予報（tenki.jp）",
+      "u": "https://tenki.jp/long/three_month/10300/"
+     },
+     {
+      "t": "関東甲信 この冬は暖冬傾向も 気温変化大きく大雪おそれも（NHK 11月24日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261124de80734"
+     },
+     {
+      "t": "3か月予報 この冬は暖冬・少雪傾向（tenki.jp 11月25日）",
+      "u": "https://tenki.jp/forecaster/gureweather/2026/11/25/41435.html"
+     },
+     {
+      "t": "気象庁1か月予報 12月とは思えぬ暖かさ（ウェザーニュース 12月3日）",
+      "u": "https://weathernews.jp/news/202612/030161/"
+     },
+     {
+      "t": "長野県飯田市の天気予報（ウェザーニュース）",
+      "u": "https://weathernews.jp/onebox/tenki/nagano/20205/?tab=2"
+     }
+    ],
+    "title": "最新の警報・注意報は今回確認できず（12月8日時点は濃霧注意報のみ）。12月前半は高温傾向の予報",
+    "weight": 10
+   },
+   {
+    "cat": "地震｜長期評価",
+    "facts": [
+     "12月12日朝の更新で気象庁の「南海トラフ地震に関連する情報」一覧（取得は12月9日朝時点のコピー）を確認：最新は12月7日17時の定例の関連解説情報で「特段の変化は観測されていない」。臨時情報は2025年1月13日の「調査終了」以降出ていない。これより新しい発表は見当たらない（気象庁）",
+     "12月7日17時の気象庁「南海トラフ地震関連解説情報」：大規模地震の発生の可能性が平常時と比べて相対的に高まったと考えられる特段の変化は観測されていない。11月8日の愛知県東部の地震（M5.7）はプレート間の固着状況の特段の変化を示すものではないと評価（気象庁）",
+     "同情報では、四国西部（11月3〜7日、16〜26日）と紀伊半島中部〜西部（11月21〜29日）で深部低周波地震（微動）を観測。静岡県西部〜愛知県東部（2022年初頭から）と四国西部（2026年夏ごろから）の地殻変動は長期的ゆっくりすべりによるものとしている。次回の評価検討会は2027年1月8日の予定（気象庁）",
+     "臨時情報は出ていない。気象庁の南海トラフ情報ページ（12月7日朝時点の内容）で最新の臨時情報は2025年1月13日の「調査終了」（気象庁）",
+     "11月8日1時4分ごろ、愛知県東部（深さ41km）でM5.7の地震。最大震度5強（愛知県知多市）。長野県では売木村で震度5弱、飯田市で震度4。津波の心配なし（気象庁、tenki.jp 11月8日）",
+     "NHKによると愛知で震度5強は約30年ぶりで、22人がけが。気象庁は1週間ほど同程度の揺れに注意を呼びかけた（NHK 11月8日）",
+     "11月9日17時の気象庁「南海トラフ地震関連解説情報」：大規模地震の発生の可能性が平常時と比べて相対的に高まったと考えられる特段の変化は観測されていない。10月25日の日向灘の地震（M5.2）と11月8日の愛知県東部の地震（M5.7）は、プレート間の固着状況の特段の変化を示すものではないと評価（気象庁）",
+     "11月9日の気象庁発表によると、次回の評価検討会は12月7日の予定（気象庁）",
+     "気象庁の週間概況（11月20〜26日）では、南海トラフ周辺の監視領域内でM3.5以上の目立った活動はなかった（気象庁 11月27日）",
+     "政府の地震調査委員会が30年以内の確率を「60〜90%程度以上」と「20〜50%」の併記に見直し（2025年）。防災上は高い方の数値の強調が望ましいとしている",
+     "飯田市は南海トラフ地震防災対策推進地域に指定されている（内閣府防災、令和7年7月1日現在の一覧）"
+    ],
+    "guess": [
+     "定例の評価で異常は示されなかった。飯田市は推進地域のため、家具の固定や水・ボンベの点検は引き続き有効（推測）",
+     "点数70はこのアプリの判断（据え置き）"
+    ],
+    "id": "nankai",
+    "score": 70,
+    "sources": [
+     {
+      "t": "南海トラフ地震に関連する情報（定例 12月7日17時、気象庁）",
+      "u": "https://www.data.jma.go.jp/eew/data/nteq/teirei/202612071700_teirei.html"
+     },
+     {
+      "t": "南海トラフ地震に関連する情報（気象庁）",
+      "u": "https://www.data.jma.go.jp/eew/data/nteq"
+     },
+     {
+      "t": "気象庁 南海トラフ地震関連解説情報（12月7日）",
+      "u": "https://www.jma.go.jp/jma/press/2612/07a/nt20261207.html"
+     },
+     {
+      "t": "南海トラフ地震関連解説情報について（気象庁 11月9日）",
+      "u": "https://www.jma.go.jp/jma/press/2611/09a/nt20261109.html"
+     },
+     {
+      "t": "震度5強“南海トラフに特段の影響を及ぼさず”気象庁検討会（NHK 11月9日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261109de73169"
+     },
+     {
+      "t": "愛知で震度5強 22人けが 各地の被害状況（NHK 11月8日）",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261108de72310"
+     },
+     {
+      "t": "愛知県で震度5強の地震 津波の心配なし（tenki.jp 11月8日）",
+      "u": "https://tenki.jp/forecaster/deskpart/2026/11/08/41241.html"
+     },
+     {
+      "t": "南海トラフ地震の確率見直し（JSTサイエンスポータル）",
+      "u": "https://scienceportal.jst.go.jp/stories/20251022_e01/"
+     },
+     {
+      "t": "南海トラフ地震防災対策推進地域 市町村一覧（内閣府防災）",
+      "u": "https://www.bousai.go.jp/jishin/nankai/pdf/nankaitrough_shichouson.pdf"
+     },
+     {
+      "t": "南海トラフ周辺の週間地震活動概況 No.48（気象庁 11月27日 PDF）",
+      "u": "https://www.data.jma.go.jp/eqev/data/gaikyo/weekly/nt/nt20261127_48.pdf"
+     }
+    ],
+    "title": "12月7日の評価は「特段の変化なし」（気象庁）。臨時情報は出ていない。次回評価は1月8日予定",
+    "weight": 20
+   }
+  ],
+  "region": "長野県飯田市",
+  "updatedAt": "2026-12-12T07:00:00+09:00"
+ }
 }
