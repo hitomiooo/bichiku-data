@@ -406,10 +406,51 @@
     ],
     "title": "12月4〜10日も「特に目立った活動なし」（気象庁 週間概況）。臨時情報は出ていない。次回評価は1月8日予定",
     "weight": 20
+   },
+   {
+    "id": "cyber",
+    "cat": "世界｜サイバー・物流",
+    "weight": 10,
+    "title": "南アフリカの港がサイバー攻撃で一時停止（12月6日に不可抗力宣言）。日本の港・物流の停止は12月17日時点で確認できず",
+    "facts": [
+     "南アフリカの港湾会社トランスネットの5つのコンテナターミナルが、12月5〜6日の週末のサイバー攻撃で停止し、12月6日に不可抗力を宣言。12月8日にはコンテナ作業が約70%まで回復したと報じられたが、宣言は継続。攻撃者は特定されていない（The Loadstar 12月10日、Vision Times 12月9日）",
+     "12月10〜11日ごろ、ケープタウン港で船の待ち時間が最大3日程度と報じられた（j-log 12月13日のまとめ）",
+     "2026年1月1日〜11月28日の海運・港湾・造船へのランサムウェア被害は68件で、前年同期の21件から+224%。港湾は5件から25件（韓国CYTURの白書、gCaptain 12月8日）",
+     "米国当局は、最大50隻の商船へのサイバー攻撃にイランが関わった疑いを調査中。メール・通信の障害は出たが、FBIと沿岸警備隊は運航の混乱や危険の報告はないとしている。イランの関与は匿名の当局者の疑いの段階（NPR／OPB 11月24日）",
+     "日本国内のサイバー被害件数は10月265件・11月244件で、9月の96件から増加（TrendAIの集計、ロイター経由でVision Times 12月9日）",
+     "12月17日の時点で、日本の港湾・大手物流会社・大手食品会社がサイバー攻撃で止まったとの報道は、確認できた範囲では見当たらない"
+    ],
+    "guess": [
+     "推測：南アフリカの港の停止は日本の主な輸入ルートではないため、食料品やエネルギーの価格への直接の影響は小さいと考えられます。影響が大きいのは日本国内の港や大手物流・食品会社が止まった場合で、数日〜数週間、一部の商品が品薄になる可能性があります。ふだんの3日〜1週間分のローリングストックで対応できる範囲です",
+     "点数35はこのアプリの判断（新設）"
+    ],
+    "sources": [
+     {
+      "t": "Transnet cyberattack: when ports invoke force majeure（The Loadstar 12月10日）",
+      "u": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/"
+     },
+     {
+      "t": "Wave of Global Cyberattacks Disrupts Factories, Shipping Ports, and Financial Institutions（Vision Times 12月9日）",
+      "u": "https://www.visiontimes.com/2026/12/09/wave-of-global-cyberattacks-disrupts-factories-shipping-ports-and-financial-institutions.html"
+     },
+     {
+      "t": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224%（gCaptain 12月8日）",
+      "u": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/"
+     },
+     {
+      "t": "U.S. government investigates Iranian ties to as many as 50 hacked commercial vessels（OPB／NPR 11月24日）",
+      "u": "https://www.opb.org/article/2026/11/24/u-s-government-investigates-iranian-ties-to-as-many-as-50-hacked-commercial-vessels/"
+     },
+     {
+      "t": "今日のグローバル物流ニュース（j-log 12月13日）",
+      "u": "https://j-log.com/2026/12/13/%E4%BB%8A%E6%97%A5%E3%81%AE%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E7%89%A9%E6%B5%81%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%EF%BC%882026%E5%B9%B412%E6%9C%8813%E6%97%A5%E6%99%82%E7%82%B9%EF%BC%89"
+     }
+    ],
+    "score": 35
    }
   ],
   "region": "長野県飯田市",
-  "updatedAt": "2026-12-17T07:10:00+09:00"
+  "updatedAt": "2026-12-17T08:00:00+09:00"
  },
  "prices": {
   "buylist": [
@@ -1617,7 +1658,7 @@
   },
   {
    "date": "2026-12-17",
-   "index": 68
+   "index": 65
   }
  ]
 }
